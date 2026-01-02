@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MySpace Profile</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-info">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+                    <img src="img/page-logo.png" alt="Page Logo" class="img-fluid navbar-logo">
+                    MySpace
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+                    aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mainNavbar">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Profile</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Music</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Videos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Charts</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            More Info
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">My Home Country</a></li>
+                                <li><a class="dropdown-item" href="#">What I like About Canada</a></li>
+                                <li><a class="dropdown-item" href="#">Involving in my community</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">My Account</a>
+                        </li>
+                    </ul>
+                    <form class="d-flex" role="search">
+                        <input class="form-control me-2" type="search" placeholder="Search">
+                        <button class="btn btn-outline-light" type="submit">Search</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <div class="container my-4">
+            <div class="row align-items-stretch">
+                <aside class="col-lg-4 mb-4 h-100">
+                    <div class="card mb-3 p-3 h-100">
+                        <img src="img/profile-image.png" class="card-img-top img-fluid" alt="Profile image">
+                        <div class="card-body">
+                            <h2 class="card-title h4 fw-bold text-center">Gabrielle</h2>
+                            <p><strong>AGE:</strong> 31</p>
+                            <p><strong>LOCATION:</strong> Edmonton, Alberta, Canada</p>
+                            <p><strong>GENRES:</strong> Real life / Tech / Immigration / Humor</p>
+                        </div>
+                    </div>
+                    <div class="card mb-3">
+                        <div class="card-header fw-bold text-center">
+                            Contacting Gabrielle
+                        </div>
+                        <div class="card-body d-grid gap-2">
+                            <button type="button" class="contact-btn w-100">
+                                <i class="bi bi-person-plus me-2"></i>
+                                Add Friend
+                            </button>
+                            <button type="button" class="contact-btn w-100">
+                                <i class="bi bi-envelope me-2"></i>
+                                Send Message
+                            </button>
+                           <button type="button" class="contact-btn w-100">
+                                <i class="bi bi-people me-2"></i>
+                                Add to Group
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card mb-3">
+                        <div class="card-header fw-bold text-center">
+                            Favorite Movies / TV Series
+                        </div>
+                        <ul class="list-group list-group-flush media-list">
+                            <li class="list-group-item d-flex align-items-center">
+                                <i class="bi bi-play-fill me-2"></i>
+                                Titanic - Leonardo Dicaprio, Kate Winslet
+                            </li>
+                            <li class="list-group-item d-flex align-items-center">
+                                <i class="bi bi-play-fill me-2"></i>
+                                The Tourist - Angelina Jolie, Johnny Depp
+                            </li>
+                            <li class="list-group-item d-flex align-items-center">
+                                <i class="bi bi-play-fill me-2"></i>
+                                Desperate Housewives - Teri Hatcher, Eva Longoria
+                            </li>
+                            <li class="list-group-item d-flex align-items-center">
+                                <i class="bi bi-play-fill me-2"></i>
+                                24 - Kiefer Sutherland, Mary Lynn
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="card mb-3">
+                        <div class="card-header fw-bold text-center">
+                            Latest Blog Entry
+                        </div>
+                        <div class="card-body mb-5">
+                            <p class="card-text mt-4 mb-2">
+                                Starting a new life in Canada has been full of surprises…
+                                from the weather to the people, to all the little moments
+                                that remind me why I chose this journey.
+                            </p>
+                            <a href="#" class="card-link">Read More...</a>
+                        </div>
+
+                    </div>
+                </aside>
+
+                <section class="col-lg-8 d-flex flex-column gap-3 h-100">
+                    <div class="card p-3 h-100 main-card">
+                        <h3 class="h5 fw-bold text-center">About Me</h3>
+                        <p>My name is Gabrielle, and I’m a new immigrant discovering life in Canada one adventure at a
+                            time. I’m a joyful person with a big sense of humor, and I genuinely enjoy connecting with
+                            people and sharing real-life experiences. I love learning, exploring new ideas, and finding
+                            meaning in everyday moments. I’m also passionate about technology and currently diving into
+                            the world of software development. My journey is a mix of curiosity, resilience, and
+                            excitement for what’s ahead, and I’m happy to bring others along with me.</p>
+                    </div>
+                    <div class="card p-3 mb-3 main-card">
+                        <h3 class="h5 fw-bold text-center">My Tech Journey</h3>
+                        <p class="mb-3">I started my career as a medical lab tech, working with microscopes and
+                            diagnostics, until one day I realized I wanted a new challenge. So I turned to software
+                            development. Every day, I’m learning something new, sometimes confusing, but always exciting.
+                            From my first “Hello World” to debugging real projects, this journey is teaching me
+                            patience, creativity, and determination. I’m not just switching careers… I’m discovering a
+                            world where I can grow, struggle, laugh, and build things I never imagined.</p>
+                        <hr>
+
+                        <h4 class="h6 mt-1 fw-bold text-center">My Favorite Quotes</h4>
+                        <p class="fst-italic mb-1">“Great things are not done by impulse, but by a series of small
+                            things brought together.”</p>
+                        <p class="text-muted mb-3">— Vincent Van Gogh</p>
+                        <p class="fst-italic mb-1">“You don’t need to see the whole staircase, just take the first
+                            step.”</p>
+                        <p class="text-muted mb-1">— Martin Luther King Jr.</p>
+
+                    </div>
+
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="card p-3 h-100 stats-card">
+                                <h3 class="h6 fw-bold text-center">Mood & Stats</h3>
+                                <ul class="list-group list-group-flush">
+                                    <li class="list-group-item d-flex align-items-center">
+                                        <i class="bi bi-emoji-smile me-2 text-warning"></i>
+                                        Feeling: Joyful & Determined
+                                    </li>
+                                    <li class="list-group-item d-flex align-items-center">
+                                        <i class="bi bi-graph-up-arrow me-2 text-success"></i>
+                                        Profile views: 27 today
+                                    </li>
+                                    <li class="list-group-item d-flex align-items-center">
+                                        <i class="bi bi-clock-history me-2 text-primary"></i>
+                                        Last Login: Today
+                                    </li>
+                                    <li class="list-group-item d-flex align-items-center">
+                                        <i class="bi bi-calendar-heart me-2 text-warning"></i>
+                                        Member Since: 2025
+                                    </li>
+                                    <li class="list-group-item d-flex align-items-center">
+                                        <i class="bi bi-lightning-charge-fill me-2 text-warning"></i>
+                                        Energy Level: High (powered by hope and coffee)
+                                    </li>
+                                    <li class="list-group-item d-flex align-items-center">
+                                        <i class="bi bi-journal-code me-2 text-info"></i>
+                                        Coding Streak: High 12 days in a row
+                                    </li>
+                                </ul>
+                            </div>
+
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card p-3 h-100">
+                                <h3 class="h6 fw-bold text-center">Upcoming Shows</h3>
+                                <ul class="list-group list-group-flush">
+                                    <li class="list-group-item d-flex align-items-center">
+                                        <i class="bi bi-camera-video-fill me-2 text-danger"></i>
+                                        Newcomer Storytime - Friday
+                                    </li>
+                                    <li class="list-group-item d-flex align-items-center">
+                                        <i class="bi bi-laptop-fill me-2 text-primary"></i>
+                                        "Learning Tech at 30+" mini vlog - Sunday
+                                    </li>
+                                    <li class="list-group-item d-flex align-items-center">
+                                        <i class="bi bi-globe2 me-2 text-warning"></i>
+                                        "Canada Through My Eyes" Episode 8 - Coming Soon
+                                    </li>
+                                    <li class="list-group-item d-flex align-items-center">
+                                        <i class="bi bi-lightbulb-fill me-2 text-success"></i>
+                                        Collaborating with Blandine - Next Week
+                                    </li>
+                                    <li class="list-group-item d-flex align-items-center">
+                                        <i class="bi bi-lightning-charge-fill me-2 text-info"></i>
+                                        Motivation Monday - Next Monday
+                                    </li>
+                                </ul>
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="card p-3 mb-3">
+                        <h3 class="h5 mb-5 fw-bold text-center">Top Friends</h3>
+                        <div class="row row-cols-2 row-cols-md-3 g-5">
+                            <div class="col text-center">
+                                <img src="img/css-logo.jpg" alt="CSS Logo" class="friend-logo img-fluid">
+                                <p class="mt-2 mb-0">CSS</p>
+                            </div>
+                            <div class="col text-center">
+                                <img src="img/js-logo.jpg" alt="JavaScript Logo" class="friend-logo img-fluid">
+                                <p class="mt-2 mb-0">JS</p>
+                            </div>
+                            <div class="col text-center">
+                                <img src="img/python-logo.jpg" alt="Python Logo" class="friend-logo img-fluid">
+                                <p class="mt-2 mb-0">Python</p>
+                            </div>
+                            <div class="col text-center">
+                                <img src="img/postgresql-logo.jpg" alt="PostgreSQL Logo" class="friend-logo img-fluid">
+                                <p class="mt-2 mb-0">PostgreSQL</p>
+                            </div>
+                            <div class="col text-center">
+                                <img src="img/vs-code-logo.jpg" alt="Visual Studio Code Logo" class="friend-logo img-fluid">
+                                <p class="mt-2 mb-0">Visual Studio Code</p>
+                            </div>
+                            <div class="col text-center">
+                                <img src="img/sleeping-person.png" alt="sleeping-person Logo" class="friend-logo img-fluid">
+                                <p class="mt-2 mb-0">My VIP Friend!</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </section>
+
+            </div>
+        </div>
+
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
